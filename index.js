@@ -576,23 +576,22 @@ function addCapped(a, b, min, max) {
     result = Math.min(result, max);
     return result;
 }
-
 document.addEventListener("keydown", (e) => {
     let dSpeedX = 0;
     let dSpeedY = 0;
-    if (e.key == 'ArrowUp' ) {
+    if (e.key == 'w' || e.key == 'W') {
         dSpeedX = 2;
     }
 
-    if (e.key == 'ArrowDown') {
+    if (e.key == 's' || e.key == 'S') {
         dSpeedX = -2;
     }
 
-    if (e.key == 'ArrowLeft') {
+    if (e.key == 'a' || e.key == 'A') {
         dSpeedY = -2;
     }
 
-    if (e.key == 'ArrowRight') {
+    if (e.key == 'd' || e.key == 'D') {
         dSpeedY = 2;
     }
     player.speedX = addCapped(dSpeedX,player.speedX,-2,2);
@@ -602,24 +601,25 @@ document.addEventListener("keydown", (e) => {
 document.addEventListener("keyup", (e) => {
     let dSpeedX = 0;
     let dSpeedY = 0;
-    if (e.key == 'ArrowUp') {
+    if (e.key == 'w' || e.key == 'W') {
         dSpeedX = -2;
     }
 
-    if (e.key == 'ArrowDown') {
+    if (e.key == 's' || e.key == 'S') {
         dSpeedX = 2;
     }
 
-    if (e.key == 'ArrowLeft') {
+    if (e.key == 'a' || e.key == 'A') {
         dSpeedY = 2;
     }
 
-    if (e.key == 'ArrowRight') {
+    if (e.key == 'd' || e.key == 'D') {
         dSpeedY = -2;
     }
     player.speedX = addCapped(dSpeedX,player.speedX,-2,2);
     player.speedY = addCapped(dSpeedY,player.speedY,-2,2);
 })
+
 
 
 document.addEventListener("mousemove", function (e) {
